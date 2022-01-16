@@ -15,8 +15,18 @@ Only @foragerr has access to change this file directly, but anyone with a github
 ![pr1](images/wenblok-pr-1.png)
 
 4. Note the banner message on the top (GitHub creates a copy of the repository in your account known as a fork, but that's not terribly important right now)
+
+![pr1](images/wenblok-pr-2.png)
+
 5. Make changes to the file as necessary. Note the formatting of the existing blocks, the braces `{}`, commas `,`, quotes `"` and colons `:`
 are important.
+
 6. When done making changes, scroll to the bottom of the page. Write a short message about what the changes are, and click "Propose change"
+
+![pr1](images/wenblok-pr-3.png)
+
 7. Review changes and click "Create Pull Request" on the next page
+
+![pr1](images/wenblok-pr-4.png)
+
 8. All done! @foragerr will see the Pull Request and accept it the next time they're around, or feel free to ping them on Syvita's discord channel.
