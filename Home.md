@@ -11,7 +11,8 @@ Only @foragerr has access to change this file directly, but anyone with a github
 1. Using your browser go to: https://github.com/foragerr/wenblok/blob/main/blocks.json
 2. If you're not already logged in, log in to GitHub. You may need to create an account if you don't already have one.
 3. Click on the `edit` icon:
-![foo](images/wenblock-pr-1.png)
+
+![pr1](images/wenblok-pr-1.png)
 
 4. Note the banner message on the top (GitHub creates a copy of the repository in your account known as a fork, but that's not terribly important right now)
 5. Make changes to the file as necessary. Note the formatting of the existing blocks, the braces `{}`, commas `,`, quotes `"` and colons `:`
