@@ -2,11 +2,13 @@
 
 Block information displayed in [wenblok!](https://foragerr.github.io/wenblok/) come from a file in this repository called `blocks.json`. You can view the file [here](https://github.com/foragerr/wenblok/blob/main/blocks.json)
 
-## Submitting changes
+## Updating blocks
 
 The `blocks.json` file has to be kept updated as events occur - such as adding new blocks to track, or removing outdated older blocks.
 
-Only @foragerr has access to change this file directly, but anyone with a github account can propose changes to this file that @foragerr can then accept. The GitHub way to suggest changes is by creating a "Pull Request". Here are the steps to create a Pull Request, if you're unfamiliar with that.
+Only @foragerr has access to change this file directly, but anyone with a github account can propose changes to this file that @foragerr can then accept. The GitHub way to suggest changes is by creating a "Pull Request". Below are the steps to create a Pull Request, if you're unfamiliar with that.
+
+## Creating a Pull Request
 
 1. Using your browser go to: https://github.com/foragerr/wenblok/blob/main/blocks.json
 2. If you're not already logged in, log in to GitHub. You may need to create an account if you don't already have one.
